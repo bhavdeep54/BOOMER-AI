@@ -3,7 +3,6 @@
 A founding member project that developed and deployed an AI pipeline for automated news discovery, content approval, post design, and social media posting.
 
 ## Technologies Used
-- **Python**: Core programming language for the AI pipeline.
 - **HTTP**: For making web requests.
 - **Heroku**: Platform for deployment, ensuring 99.9% uptime and scalability.
 - **n8n**: A low-code platform used for building the workflow .
@@ -12,7 +11,7 @@ A founding member project that developed and deployed an AI pipeline for automat
 - **Meta API**: For social media posting.
 - **Gemini API**: For AI-driven content creation, reducing manual workload by 90%.
 - **CraftMyPDF API**: For automated post design and distribution.
-- 
+
 ![n8n BOOMER](https://github.com/user-attachments/assets/d5e5b620-7234-48d8-92bd-fff77e5f7e6c)
 
 
